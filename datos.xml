@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE catalogo SYSTEM "datos.dtd">
+<catalogo tienda="TechNova Barahona">
+  <producto id="P001" categoria="Computadoras">
+    <nombre>Laptop Aurora 14</nombre>
+    <descripcion>Portátil ultraligera de 14 pulgadas con procesador de última generación, 16 GB de RAM y batería para todo el día.</descripcion>
+    <precio moneda="USD">849.90</precio>
+    <stock>12</stock>
+    <calificacion>4.7</calificacion>
+    <icono>💻</icono>
+  </producto>
+  <producto id="P002" categoria="Perifericos">
+    <nombre>Monitor Vista 27</nombre>
+    <descripcion>Monitor IPS de 27 pulgadas con resolución QHD, frecuencia de 144 Hz y bordes ultradelgados.</descripcion>
+    <precio moneda="USD">329.00</precio>
+    <stock>8</stock>
+    <calificacion>4.6</calificacion>
+    <icono>🖥️</icono>
+  </producto>
+  <producto id="P003" categoria="Perifericos">
+    <nombre>Teclado Mecánico Kronos</nombre>
+    <descripcion>Teclado mecánico con interruptores táctiles, retroiluminación RGB y distribución en español.</descripcion>
+    <precio moneda="USD">79.50</precio>
+    <stock>25</stock>
+    <calificacion>4.5</calificacion>
+    <icono>⌨️</icono>
+  </producto>
+  <producto id="P004" categoria="Perifericos">
+    <nombre>Mouse Inalámbrico Glide</nombre>
+    <descripcion>Mouse ergonómico inalámbrico con sensor de alta precisión y hasta 12 meses de autonomía.</descripcion>
+    <precio moneda="USD">29.99</precio>
+    <stock>40</stock>
+    <calificacion>4.3</calificacion>
+    <icono>🖱️</icono>
+  </producto>
+  <producto id="P005" categoria="AudioVideo">
+    <nombre>Auriculares Eco Sound</nombre>
+    <descripcion>Auriculares Bluetooth con cancelación activa de ruido y micrófono integrado para clases virtuales.</descripcion>
+    <precio moneda="USD">119.00</precio>
+    <stock>0</stock>
+    <calificacion>4.4</calificacion>
+    <icono>🎧</icono>
+  </producto>
+  <producto id="P006" categoria="Redes">
+    <nombre>Router Wi-Fi 6 Nexus</nombre>
+    <descripcion>Router de doble banda Wi-Fi 6 con cobertura para hogares grandes y control parental.</descripcion>
+    <precio moneda="USD">99.95</precio>
+    <stock>15</stock>
+    <calificacion>4.6</calificacion>
+    <icono>📡</icono>
+  </producto>
+  <producto id="P007" categoria="Almacenamiento">
+    <nombre>SSD Externo Rapid 1TB</nombre>
+    <descripcion>Unidad de estado sólido portátil de 1 TB con velocidades de lectura de hasta 1000 MB/s y carcasa resistente.</descripcion>
+    <precio moneda="USD">109.00</precio>
+    <stock>18</stock>
+    <calificacion>4.8</calificacion>
+    <icono>💾</icono>
+  </producto>
+  <producto id="P008" categoria="AudioVideo">
+    <nombre>Webcam Clara HD</nombre>
+    <descripcion>Cámara web Full HD con enfoque automático, micrófono dual y tapa de privacidad.</descripcion>
+    <precio moneda="USD">49.00</precio>
+    <stock>30</stock>
+    <calificacion>4.2</calificacion>
+    <icono>📹</icono>
+  </producto>
+</catalogo>

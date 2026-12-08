@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- DTD que valida la estructura de datos.xml -->
+<!ELEMENT catalogo (producto+)>
+<!ATTLIST catalogo
+  tienda CDATA #REQUIRED>
+
+<!ELEMENT producto (nombre, descripcion, precio, stock, calificacion, icono)>
+<!ATTLIST producto
+  id        ID    #REQUIRED
+  categoria (Computadoras | Perifericos | AudioVideo | Redes | Almacenamiento) #REQUIRED>
+
+<!ELEMENT nombre       (#PCDATA)>
+<!ELEMENT descripcion  (#PCDATA)>
+<!ELEMENT precio       (#PCDATA)>
+<!ATTLIST precio
+  moneda CDATA #REQUIRED>
+<!ELEMENT stock        (#PCDATA)>
+<!ELEMENT calificacion (#PCDATA)>
+<!ELEMENT icono        (#PCDATA)>

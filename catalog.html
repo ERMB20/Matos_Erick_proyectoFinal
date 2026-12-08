@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Catálogo dinámico de TechNova generado desde XML mediante una hoja de estilos XSLT.">
+  <title>Catálogo | TechNova Barahona</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="logo" href="index.html" aria-label="TechNova Barahona, ir al inicio">
+        <span class="logo-marca" aria-hidden="true">⚡</span>
+        <span>TechNova</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">☰ Menú</button>
+      <nav class="nav-principal" id="menu-principal" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Acerca de</a></li>
+          <li><a href="catalog.html" aria-current="page">Catálogo</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="seccion" aria-labelledby="titulo-catalogo">
+      <div class="contenedor">
+        <header class="seccion-encabezado">
+          <h1 id="titulo-catalogo">Catálogo de productos</h1>
+          <p>Este catálogo se genera dinámicamente: el navegador lee <code>datos.xml</code> y lo transforma con <code>datos.xsl</code> (XSLT).</p>
+        </header>
+
+        <div class="filtros" id="filtros" role="group" aria-label="Filtrar productos por categoría"></div>
+
+        <div id="catalogo-dinamico" aria-live="polite" aria-busy="false" data-prerender="true">
+          <!-- INICIO: salida de datos.xsl aplicada a datos.xml (regenerar con build.py) -->
+          <div class="catalogo-resultado"><p class="catalogo-resumen" role="status"><strong>8</strong> productos en
+                  <strong>TechNova Barahona</strong> ·
+                  <strong>7</strong> disponibles
+                </p><h3 class="subtitulo-catalogo">Vista en tarjetas</h3><div class="grid-productos"><article class="tarjeta-producto" data-categoria="AudioVideo"><div class="tarjeta-icono" aria-hidden="true">🎧</div><span class="etiqueta categoria">AudioVideo</span><h4>Auriculares Eco Sound</h4><p class="descripcion">Auriculares Bluetooth con cancelación activa de ruido y micrófono integrado para clases virtuales.</p><p class="precio">119.00 USD</p><p class="meta"><span>★ 4.4</span><span class="etiqueta agotado">Agotado</span></p></article><article class="tarjeta-producto" data-categoria="Computadoras"><div class="tarjeta-icono" aria-hidden="true">💻</div><span class="etiqueta categoria">Computadoras</span><h4>Laptop Aurora 14</h4><p class="descripcion">Portátil ultraligera de 14 pulgadas con procesador de última generación, 16 GB de RAM y batería para todo el día.</p><p class="precio">849.90 USD</p><p class="meta"><span>★ 4.7</span><span class="etiqueta disponible">Disponible</span></p></article><article class="tarjeta-producto" data-categoria="Perifericos"><div class="tarjeta-icono" aria-hidden="true">🖥️</div><span class="etiqueta categoria">Perifericos</span><h4>Monitor Vista 27</h4><p class="descripcion">Monitor IPS de 27 pulgadas con resolución QHD, frecuencia de 144 Hz y bordes ultradelgados.</p><p class="precio">329.00 USD</p><p class="meta"><span>★ 4.6</span><span class="etiqueta poco">Quedan 8</span></p></article><article class="tarjeta-producto" data-categoria="Perifericos"><div class="tarjeta-icono" aria-hidden="true">🖱️</div><span class="etiqueta categoria">Perifericos</span><h4>Mouse Inalámbrico Glide</h4><p class="descripcion">Mouse ergonómico inalámbrico con sensor de alta precisión y hasta 12 meses de autonomía.</p><p class="precio">29.99 USD</p><p class="meta"><span>★ 4.3</span><span class="etiqueta disponible">Disponible</span></p></article><article class="tarjeta-producto" data-categoria="Redes"><div class="tarjeta-icono" aria-hidden="true">📡</div><span class="etiqueta categoria">Redes</span><h4>Router Wi-Fi 6 Nexus</h4><p class="descripcion">Router de doble banda Wi-Fi 6 con cobertura para hogares grandes y control parental.</p><p class="precio">99.95 USD</p><p class="meta"><span>★ 4.6</span><span class="etiqueta disponible">Disponible</span></p></article><article class="tarjeta-producto" data-categoria="Almacenamiento"><div class="tarjeta-icono" aria-hidden="true">💾</div><span class="etiqueta categoria">Almacenamiento</span><h4>SSD Externo Rapid 1TB</h4><p class="descripcion">Unidad de estado sólido portátil de 1 TB con velocidades de lectura de hasta 1000 MB/s y carcasa resistente.</p><p class="precio">109.00 USD</p><p class="meta"><span>★ 4.8</span><span class="etiqueta disponible">Disponible</span></p></article><article class="tarjeta-producto" data-categoria="Perifericos"><div class="tarjeta-icono" aria-hidden="true">⌨️</div><span class="etiqueta categoria">Perifericos</span><h4>Teclado Mecánico Kronos</h4><p class="descripcion">Teclado mecánico con interruptores táctiles, retroiluminación RGB y distribución en español.</p><p class="precio">79.50 USD</p><p class="meta"><span>★ 4.5</span><span class="etiqueta disponible">Disponible</span></p></article><article class="tarjeta-producto" data-categoria="AudioVideo"><div class="tarjeta-icono" aria-hidden="true">📹</div><span class="etiqueta categoria">AudioVideo</span><h4>Webcam Clara HD</h4><p class="descripcion">Cámara web Full HD con enfoque automático, micrófono dual y tapa de privacidad.</p><p class="precio">49.00 USD</p><p class="meta"><span>★ 4.2</span><span class="etiqueta disponible">Disponible</span></p></article></div><h3 class="subtitulo-catalogo">Tabla comparativa</h3><div class="tabla-wrapper" tabindex="0" role="region" aria-label="Tabla comparativa de productos, desplazable"><table class="tabla-datos"><caption>Comparativa de productos del catálogo de TechNova Barahona</caption><thead><tr><th scope="col">Código</th><th scope="col">Producto</th><th scope="col">Categoría</th><th scope="col" class="num">Precio</th><th scope="col" class="num">Stock</th><th scope="col" class="num">Calificación</th></tr></thead><tbody><tr><th scope="row">P001</th><td>Laptop Aurora 14</td><td>Computadoras</td><td class="num">849.90 USD</td><td class="num">12</td><td class="num">4.7 / 5</td></tr><tr><th scope="row">P002</th><td>Monitor Vista 27</td><td>Perifericos</td><td class="num">329.00 USD</td><td class="num">8</td><td class="num">4.6 / 5</td></tr><tr><th scope="row">P003</th><td>Teclado Mecánico Kronos</td><td>Perifericos</td><td class="num">79.50 USD</td><td class="num">25</td><td class="num">4.5 / 5</td></tr><tr><th scope="row">P004</th><td>Mouse Inalámbrico Glide</td><td>Perifericos</td><td class="num">29.99 USD</td><td class="num">40</td><td class="num">4.3 / 5</td></tr><tr><th scope="row">P005</th><td>Auriculares Eco Sound</td><td>AudioVideo</td><td class="num">119.00 USD</td><td class="num"><span class="etiqueta agotado">Agotado</span></td><td class="num">4.4 / 5</td></tr><tr><th scope="row">P006</th><td>Router Wi-Fi 6 Nexus</td><td>Redes</td><td class="num">99.95 USD</td><td class="num">15</td><td class="num">4.6 / 5</td></tr><tr><th scope="row">P007</th><td>SSD Externo Rapid 1TB</td><td>Almacenamiento</td><td class="num">109.00 USD</td><td class="num">18</td><td class="num">4.8 / 5</td></tr><tr><th scope="row">P008</th><td>Webcam Clara HD</td><td>AudioVideo</td><td class="num">49.00 USD</td><td class="num">30</td><td class="num">4.2 / 5</td></tr></tbody><tfoot><tr><th scope="row" colspan="3">Precio promedio</th><td class="num" colspan="3">208.17 USD</td></tr></tfoot></table></div></div>
+          <!-- FIN -->
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion alterna" aria-labelledby="titulo-archivos">
+      <div class="contenedor">
+        <header class="seccion-encabezado">
+          <h2 id="titulo-archivos">Archivos del catálogo</h2>
+          <p>Puedes consultar cada pieza de la arquitectura de datos:</p>
+        </header>
+        <ul class="etiquetas" style="justify-content:center">
+          <li><a href="datos.xml">datos.xml</a></li>
+          <li><a href="datos.dtd">datos.dtd</a></li>
+          <li><a href="datos.xsd">datos.xsd</a></li>
+          <li><a href="datos.xsl">datos.xsl</a></li>
+        </ul>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <section aria-labelledby="pie-marca">
+        <h2 id="pie-marca">TechNova Barahona</h2>
+        <p>Proyecto final de Diseño de Páginas y Aplicaciones Web I. Tienda ficticia de tecnología creada con fines académicos.</p>
+      </section>
+      <nav aria-label="Enlaces del pie de página">
+        <h2>Navegación</h2>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Acerca de</a></li>
+          <li><a href="catalog.html">Catálogo</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <address>
+        <h2>Autor</h2>
+        <p>Erick Rowdy Matos Bello<br>Mat. 2023-1318<br>UCATEBA, Barahona, R. D.</p>
+      </address>
+    </div>
+    <p class="pie-copy">&copy; 2026 TechNova Barahona. Escuela de Informática y Sistemas.</p>
+  </footer>
+
+  <script src="js/principal.js"></script>
+</body>
+</html>

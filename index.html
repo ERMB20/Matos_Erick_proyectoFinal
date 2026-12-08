@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TechNova Barahona: tecnología para estudiar, trabajar y crear. Catálogo dinámico con XML y XSLT.">
+  <title>Inicio | TechNova Barahona</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="logo" href="index.html" aria-label="TechNova Barahona, ir al inicio">
+        <span class="logo-marca" aria-hidden="true">⚡</span>
+        <span>TechNova</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">☰ Menú</button>
+      <nav class="nav-principal" id="menu-principal" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html" aria-current="page">Inicio</a></li>
+          <li><a href="about.html">Acerca de</a></li>
+          <li><a href="catalog.html">Catálogo</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" aria-labelledby="titulo-hero">
+      <div class="contenedor">
+        <div class="hero-texto animar">
+          <h1 id="titulo-hero">La tecnología que impulsa tu futuro</h1>
+          <p>Computadoras, periféricos, redes y almacenamiento seleccionados para estudiantes y profesionales de Barahona.</p>
+          <div class="hero-botones">
+            <a class="btn" href="catalog.html">Ver catálogo</a>
+            <a class="btn btn-borde" href="contact.html">Contáctanos</a>
+          </div>
+        </div>
+        <div class="hero-visual" aria-hidden="true">💻</div>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-ventajas">
+      <div class="contenedor">
+        <header class="seccion-encabezado">
+          <h2 id="titulo-ventajas">¿Por qué elegirnos?</h2>
+          <p>Tres razones por las que nuestros clientes vuelven.</p>
+        </header>
+        <div class="rejilla tres">
+          <article class="tarjeta">
+            <span class="icono" aria-hidden="true">🚚</span>
+            <h3>Entrega local</h3>
+            <p>Llevamos tus equipos a cualquier punto de la región de Barahona en un máximo de 48 horas.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="icono" aria-hidden="true">🛡️</span>
+            <h3>Garantía real</h3>
+            <p>Todos los productos incluyen garantía de fábrica y soporte técnico para configuración inicial.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="icono" aria-hidden="true">💬</span>
+            <h3>Asesoría honesta</h3>
+            <p>Te ayudamos a elegir el equipo que realmente necesitas, sin pagar de más.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion alterna" aria-labelledby="titulo-cifras">
+      <div class="contenedor">
+        <h2 id="titulo-cifras" class="sr-only">Cifras del catálogo</h2>
+        <div class="estadisticas">
+          <div class="estadistica"><strong>8</strong><span>Productos en catálogo</span></div>
+          <div class="estadistica"><strong>5</strong><span>Categorías</span></div>
+          <div class="estadistica"><strong>4.5</strong><span>Calificación media</span></div>
+          <div class="estadistica"><strong>48 h</strong><span>Entrega máxima</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-tecnico">
+      <div class="contenedor">
+        <header class="seccion-encabezado">
+          <h2 id="titulo-tecnico">Un catálogo que se genera solo</h2>
+          <p>Los productos viven en un archivo XML validado con DTD y XSD. Una hoja XSLT los transforma en tarjetas y tabla comparativa cada vez que abres el catálogo.</p>
+          <a class="btn" href="catalog.html">Explorar el catálogo dinámico</a>
+        </header>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <section aria-labelledby="pie-marca">
+        <h2 id="pie-marca">TechNova Barahona</h2>
+        <p>Proyecto final de Diseño de Páginas y Aplicaciones Web I. Tienda ficticia de tecnología creada con fines académicos.</p>
+      </section>
+      <nav aria-label="Enlaces del pie de página">
+        <h2>Navegación</h2>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Acerca de</a></li>
+          <li><a href="catalog.html">Catálogo</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <address>
+        <h2>Autor</h2>
+        <p>Erick Rowdy Matos Bello<br>Mat. 2023-1318<br>UCATEBA, Barahona, R. D.</p>
+      </address>
+    </div>
+    <p class="pie-copy">&copy; 2026 TechNova Barahona. Escuela de Informática y Sistemas.</p>
+  </footer>
+
+  <script src="js/principal.js"></script>
+</body>
+</html>

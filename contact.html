@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Escríbenos desde el formulario de contacto validado de TechNova Barahona.">
+  <title>Contacto | TechNova Barahona</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="logo" href="index.html" aria-label="TechNova Barahona, ir al inicio">
+        <span class="logo-marca" aria-hidden="true">⚡</span>
+        <span>TechNova</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">☰ Menú</button>
+      <nav class="nav-principal" id="menu-principal" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Acerca de</a></li>
+          <li><a href="catalog.html">Catálogo</a></li>
+          <li><a href="contact.html" aria-current="page">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="seccion" aria-labelledby="titulo-contacto">
+      <div class="contenedor">
+        <header class="seccion-encabezado">
+          <h1 id="titulo-contacto">Contacto</h1>
+          <p>¿Dudas sobre un producto? Completa el formulario y te responderemos pronto.</p>
+        </header>
+
+        <div class="contacto-layout">
+          <form class="formulario" id="form-contacto" action="#" method="post" aria-labelledby="titulo-form">
+            <h2 id="titulo-form">Envíanos un mensaje</h2>
+            <p class="ayuda">Los campos marcados con <span class="req" aria-hidden="true">*</span><span class="sr-only">asterisco</span> son obligatorios.</p>
+
+            <div class="campo">
+              <label for="nombre">Nombre completo <span class="req" aria-hidden="true">*</span></label>
+              <input type="text" id="nombre" name="nombre" required minlength="3" maxlength="60"
+                     pattern="[A-Za-zÁÉÍÓÚáéíóúÑñÜü ]+" autocomplete="name"
+                     aria-describedby="nombre-error" placeholder="Ej.: Erick Matos">
+              <div class="mensaje-error" id="nombre-error" aria-live="polite"></div>
+            </div>
+
+            <div class="campo">
+              <label for="correo">Correo electrónico <span class="req" aria-hidden="true">*</span></label>
+              <input type="email" id="correo" name="correo" required autocomplete="email"
+                     aria-describedby="correo-error" placeholder="nombre@dominio.com">
+              <div class="mensaje-error" id="correo-error" aria-live="polite"></div>
+            </div>
+
+            <div class="campo">
+              <label for="telefono">Teléfono (opcional)</label>
+              <input type="tel" id="telefono" name="telefono" pattern="[0-9]{3}-[0-9]{3}-[0-9]{4}"
+                     autocomplete="tel" aria-describedby="telefono-ayuda telefono-error" placeholder="809-555-1234">
+              <div class="ayuda" id="telefono-ayuda">Formato: 809-555-1234</div>
+              <div class="mensaje-error" id="telefono-error" aria-live="polite"></div>
+            </div>
+
+            <div class="campo">
+              <label for="asunto">Asunto <span class="req" aria-hidden="true">*</span></label>
+              <select id="asunto" name="asunto" required aria-describedby="asunto-error">
+                <option value="">Selecciona una opción…</option>
+                <option value="cotizacion">Solicitar cotización</option>
+                <option value="soporte">Soporte técnico</option>
+                <option value="garantia">Garantía</option>
+                <option value="otro">Otro</option>
+              </select>
+              <div class="mensaje-error" id="asunto-error" aria-live="polite"></div>
+            </div>
+
+            <div class="campo">
+              <label for="mensaje">Mensaje <span class="req" aria-hidden="true">*</span></label>
+              <textarea id="mensaje" name="mensaje" required minlength="20" maxlength="500"
+                        aria-describedby="mensaje-error contador" placeholder="Cuéntanos en qué podemos ayudarte (mínimo 20 caracteres)"></textarea>
+              <div class="contador" id="contador" aria-live="off">0 / 500 caracteres</div>
+              <div class="mensaje-error" id="mensaje-error" aria-live="polite"></div>
+            </div>
+
+            <div class="campo casilla">
+              <input type="checkbox" id="acepto" name="acepto" required aria-describedby="acepto-error">
+              <label for="acepto">Acepto el tratamiento de mis datos para responder a esta consulta. <span class="req" aria-hidden="true">*</span></label>
+              <div class="mensaje-error" id="acepto-error" aria-live="polite"></div>
+            </div>
+
+            <button class="btn" type="submit">Enviar mensaje</button>
+            <div class="resultado-form" id="resultado-form" role="status" aria-live="polite"></div>
+          </form>
+
+          <aside aria-labelledby="titulo-info">
+            <div class="tarjeta">
+              <h2 id="titulo-info">Información de contacto</h2>
+              <ul class="info-contacto">
+                <li><span class="icono" aria-hidden="true">📍</span><div><strong>Dirección</strong><br>Barahona, República Dominicana</div></li>
+                <li><span class="icono" aria-hidden="true">🕘</span><div><strong>Horario</strong><br>Lunes a viernes, 8:00 a. m. – 6:00 p. m.</div></li>
+                <li><span class="icono" aria-hidden="true">✉️</span><div><strong>Autor del proyecto</strong><br>Erick Rowdy Matos Bello</div></li>
+              </ul>
+              <p class="ayuda">Sitio con fines académicos: el formulario valida los datos pero no los envía a ningún servidor.</p>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <section aria-labelledby="pie-marca">
+        <h2 id="pie-marca">TechNova Barahona</h2>
+        <p>Proyecto final de Diseño de Páginas y Aplicaciones Web I. Tienda ficticia de tecnología creada con fines académicos.</p>
+      </section>
+      <nav aria-label="Enlaces del pie de página">
+        <h2>Navegación</h2>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Acerca de</a></li>
+          <li><a href="catalog.html">Catálogo</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <address>
+        <h2>Autor</h2>
+        <p>Erick Rowdy Matos Bello<br>Mat. 2023-1318<br>UCATEBA, Barahona, R. D.</p>
+      </address>
+    </div>
+    <p class="pie-copy">&copy; 2026 TechNova Barahona. Escuela de Informática y Sistemas.</p>
+  </footer>
+
+  <script src="js/principal.js"></script>
+</body>
+</html>

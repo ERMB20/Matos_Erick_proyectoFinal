@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Conoce el proyecto TechNova Barahona, su autor y las tecnologías web utilizadas.">
+  <title>Acerca de | TechNova Barahona</title>
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body>
+  <a class="saltar-contenido" href="#contenido">Saltar al contenido principal</a>
+
+  <header class="cabecera">
+    <div class="contenedor">
+      <a class="logo" href="index.html" aria-label="TechNova Barahona, ir al inicio">
+        <span class="logo-marca" aria-hidden="true">⚡</span>
+        <span>TechNova</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="menu-principal">☰ Menú</button>
+      <nav class="nav-principal" id="menu-principal" aria-label="Navegación principal">
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html" aria-current="page">Acerca de</a></li>
+          <li><a href="catalog.html">Catálogo</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="contenido">
+    <section class="seccion" aria-labelledby="titulo-about">
+      <div class="contenedor">
+        <header class="seccion-encabezado">
+          <h1 id="titulo-about">Acerca del proyecto</h1>
+          <p>Un sitio web profesional construido con estándares web: HTML5 semántico, CSS externo y datos en XML.</p>
+        </header>
+
+        <div class="dos-columnas">
+          <aside class="perfil" aria-labelledby="titulo-autor">
+            <div class="avatar" aria-hidden="true">EM</div>
+            <h2 id="titulo-autor">Erick Rowdy Matos Bello</h2>
+            <p>Matrícula 2023-1318<br>Ingeniería de Sistemas<br>UCATEBA — Barahona, R. D.</p>
+          </aside>
+          <article>
+            <h2>Sobre el autor</h2>
+            <p>Soy estudiante de Ingeniería de Sistemas en la Universidad Católica Tecnológica de Barahona (UCATEBA). Este sitio es mi proyecto final de la asignatura Diseño de Páginas y Aplicaciones Web I, de la Escuela de Informática y Sistemas.</p>
+            <p>El objetivo fue aplicar de forma integrada la semántica de HTML5, el diseño responsive con Flexbox y Grid, la validación de formularios y la separación entre datos y presentación mediante XML y XSLT.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion alterna" aria-labelledby="titulo-tecnologias">
+      <div class="contenedor">
+        <header class="seccion-encabezado">
+          <h2 id="titulo-tecnologias">Tecnologías utilizadas</h2>
+        </header>
+        <div class="rejilla tres">
+          <article class="tarjeta">
+            <span class="icono" aria-hidden="true">🧱</span>
+            <h3>HTML5 semántico</h3>
+            <p>Uso de <code>header</code>, <code>nav</code>, <code>main</code>, <code>section</code>, <code>article</code>, <code>aside</code> y <code>footer</code> en todas las páginas.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="icono" aria-hidden="true">🎨</span>
+            <h3>CSS avanzado</h3>
+            <p>Hoja externa con variables <code>:root</code>, Flexbox, Grid, tres breakpoints y transiciones y animaciones.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="icono" aria-hidden="true">🗂️</span>
+            <h3>XML + DTD + XSD</h3>
+            <p>Ocho productos con estructura validada por DTD y por un esquema XSD con tipos de datos.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="icono" aria-hidden="true">🔄</span>
+            <h3>XSLT</h3>
+            <p>Transforma el XML en tarjetas y en una tabla accesible, con ordenamiento, condicionales y totales.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="icono" aria-hidden="true">✅</span>
+            <h3>Validación</h3>
+            <p>Formulario con validación nativa de HTML5 y reglas adicionales en JavaScript con mensajes claros.</p>
+          </article>
+          <article class="tarjeta">
+            <span class="icono" aria-hidden="true">🌐</span>
+            <h3>GitHub Pages</h3>
+            <p>Publicación estática del sitio completo, con navegación interna funcional.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="seccion" aria-labelledby="titulo-proceso">
+      <div class="contenedor">
+        <header class="seccion-encabezado">
+          <h2 id="titulo-proceso">Proceso de desarrollo</h2>
+        </header>
+        <ol class="linea-tiempo">
+          <li><time>Fase 1</time> — Planificación de la estructura de cuatro páginas y definición del tema.</li>
+          <li><time>Fase 2</time> — Diseño del modelo de datos en XML y escritura del DTD y el XSD.</li>
+          <li><time>Fase 3</time> — Maquetación HTML5 semántica y hoja de estilos externa responsive.</li>
+          <li><time>Fase 4</time> — Transformación XSLT, formulario validado y pruebas en localhost.</li>
+          <li><time>Fase 5</time> — Publicación en GitHub Pages y verificación de todos los enlaces.</li>
+        </ol>
+      </div>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <div class="contenedor">
+      <section aria-labelledby="pie-marca">
+        <h2 id="pie-marca">TechNova Barahona</h2>
+        <p>Proyecto final de Diseño de Páginas y Aplicaciones Web I. Tienda ficticia de tecnología creada con fines académicos.</p>
+      </section>
+      <nav aria-label="Enlaces del pie de página">
+        <h2>Navegación</h2>
+        <ul>
+          <li><a href="index.html">Inicio</a></li>
+          <li><a href="about.html">Acerca de</a></li>
+          <li><a href="catalog.html">Catálogo</a></li>
+          <li><a href="contact.html">Contacto</a></li>
+        </ul>
+      </nav>
+      <address>
+        <h2>Autor</h2>
+        <p>Erick Rowdy Matos Bello<br>Mat. 2023-1318<br>UCATEBA, Barahona, R. D.</p>
+      </address>
+    </div>
+    <p class="pie-copy">&copy; 2026 TechNova Barahona. Escuela de Informática y Sistemas.</p>
+  </footer>
+
+  <script src="js/principal.js"></script>
+</body>
+</html>
