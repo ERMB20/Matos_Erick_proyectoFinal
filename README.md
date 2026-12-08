@@ -14,5 +14,9 @@ Los productos se guardan en el archivo datos.xml. Su estructura se valida con un
 
 HTML5 semántico, CSS externo con variables, Flexbox, Grid y diseño responsive, JavaScript para la validación del formulario y los filtros, y XML con XSLT para el catálogo.
 
+## Sitio publicado
+
+Enlace de GitHub Pages: https://ermb20.github.io/Matos_Erick_proyectoFinal/
+
 Probar en local: `python -m http.server 8000` y abrir http://localhost:8000
 Validar: `xmllint --noout --valid datos.xml` y `xmllint --noout --schema datos.xsd datos.xml`
